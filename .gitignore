@@ -1,0 +1,21 @@
+# 模型与权重（不入库）
+models/
+ckpts/
+fc-base/
+*.safetensors
+*.pt
+*.bin
+
+# 语料（可再生：scripts/gen_synth.py + scripts/prep_corpus.py，种子确定性）
+corpus/train.bin
+corpus/*.txt
+corpus/*.parquet
+
+# 环境与临时
+venv*/
+__pycache__/
+*.pyc
+*.log
+logs/
+.DS_Store
+RESTORE.md
